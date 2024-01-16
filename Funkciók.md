@@ -1,0 +1,1 @@
+* Funkciuo 1
