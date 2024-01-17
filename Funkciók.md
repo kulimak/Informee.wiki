@@ -1,3 +1,6 @@
+### jo napot tanar ur kerem legyen szives nem ezt a dokumentumot olvasni ugyanis nem jo, koszonom szepen.
+### kerem menjen at a projekttervre mert itt nincs semmi erdekes, csak regi cuccok :)
+
 ## Szükséges
 - Landing page
 - Regisztráció
