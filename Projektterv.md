@@ -22,16 +22,17 @@ Az, aki be van regisztrálva az Informee-re. A felhasználóról tárolva vannak
 - Oktatási szint (általános iskola, középiskola, ...)
 
 ### Pont
-Felhasználók által gyűjthető virtuális oldal-exkluzív fizetőeszköz. Az alap kezdőérték 500. Csak pozitív egész szám lehet. Pontokat posztokra lehet költeni. Hozzájutni úgy lehet, ha csinálsz egy posztot és likeokat kap az a poszt.
+Felhasználók által gyűjthető virtuális oldal-exkluzív fizetőeszköz. Az alap kezdőérték 500. Csak pozitív egész szám lehet. Pontokat posztokra lehet költeni. Hozzájutni úgy lehet, ha csinálsz egy posztot és pozitív értékeléseket kap az a poszt.
 
 ### Poszt
 Felhasználók által készített dokumentum, ami a szerző személyes készítménye. Kizárólag oktatással kapcsolatos témája lehet, érdekes, fontos információval legyen ellátva.
 A posztról tárolva vannak az alábbi adatok:
 - Azonosító (egyedi)
 - Cím
-- Tartalom
+- Tartalom (Markdown formátumban)
 - Létrehozás ideje
 - Értékelés ID-je
+- Képek (base64 encoded)
 
 ### Értékelés
 Szöveges vélemény, ami egy posztról készült. Lehet pozitív vagy negatív.
@@ -55,7 +56,6 @@ Az értékelésről tárolvavannak az alábbi adatok:
   - saját profilkép, bio, e-mail, felhasználónév, megjelenítőnév, jelszó, oktatási szint megváltoztatása
   - más felhasználók által készített posztok értékelése
   - más felhasználók profiljának megtekintése
-  - 
 
 ## Működés
 
@@ -74,15 +74,20 @@ Tehát bejelentkezés vagy regisztráció után, az appba navigálunk át, ponto
 ### Pontrendszer
 A posztot megveheti a felhasználó a pontszámításból kapott pontok eredményéért. A posztot megvétel után bármikor megtekintheti ingyen a felhasználó. A posztot (a poszt készítőjén kívül) mindenki tudja értékelni. Az értékelésért a felhasználó kap pontot  
 
-Ahhoz, hogy az általunk feltölteni kívánt tartalom publikálásra kerüljön, a "Feltöltés" oldalra kell mennünk. A "Feltöltés" oldalon kiválaszthatjuk, hogy milyen formátumban szeretnénk feltölteni, ami vagy kép vagy pedig szöveg lehet. A kiválasztott formátum és tartalom után, címmel és rövid leírással kell ellátnunk a feltölteni kívánt posztot ezzel is segítve a többi felhasználónak a tartalomszűrést. A tartalomszűrést tagekkel javíthatjuk, azaz a posztunkat eltudjuk és el is kell látnunk tagekkel, ezen felül letudjuk szűkíteni a keresést arra, hogy időben mikor milyen témák voltak a legfelkapottabbak. Felmerülhet a jövőben, hogy az általunk feltöltött tartalom már nem releváns, vagy bármi egyéb hibát jelentettek a posztunkban, ebben az esetben, szintén a "Feltöltés" oldalon tudunk a helyzetnek megfelelően eljárni.  
+### Feltöltés
+Ahhoz, hogy az általunk feltölteni kívánt tartalom publikálásra kerüljön, a "Feltöltés" oldalra kell mennünk. A "Feltöltés" oldalon markdown formátumú tartalommal, címmel és rövid leírással kell ellátnunk a feltölteni kívánt posztot. A tartalomszűrést tagekkel javíthatjuk, azaz a posztunkat eltudjuk és el is kell látnunk tagekkel, ezen felül letudjuk szűkíteni a keresést. Felmerülhet a jövőben, hogy az általunk feltöltött tartalom már nem releváns, vagy bármi egyéb hibát jelentettek a posztunkban, ebben az esetben, szintén a "Feltöltés" oldalon tudunk a helyzetnek megfelelően eljárni.  
 
-A hiteles posztokhoz aligha elengedhetetlen a hiteles fiók, így tehát lehetőségünk lesz a "Profil" oldalon arra, hogy szerkesszük e-mail címünket, felhasználónevet, a képernyőn megjelenő nevet és megváltoztathatjuk, hogy milyen oktatási képzések érdekelnek minket.  
+### Profil
+A hiteles posztokhoz aligha elengedhetetlen a hiteles fiók, így tehát lehetőségünk lesz a "Profil" oldalon arra, hogy szerkesszük e-mail címünket, felhasználónevet, a képernyőn megjelenő nevet és megváltoztathatjuk, hogy milyen oktatási képzések érdekelnek minket. 
 
+### Mások profilja
+Mások profilját is ugyanúgy meg tudjuk tekinteni. 
+
+### Rólunk
 A "Rólunk" oldalon, az oldal fejlesztőcsapat tagjait tekinthetjük meg, rövid leírással és elérhetőséggel.  
 
 
 ## Megvalósítás
-
 A projekt megvalósítása Scrum keretrendszerben zajlik, ugyanis ez a legrugalmasabb és legkedvezőbb számunkra és az oldal számára, ennek az oka, hogy az iskolai gyakorlati munkáinkat ebben végezzük el, ebben vagyunk a leggyakorlottabbak, a felhasználók igényei pedig így a legkönnyebben kielégíthetőek. Igénybe vesszük a fejlesztéshez:
 
 - Github - verziókezelő webes alkalmazást, 
@@ -92,3 +97,13 @@ A projekt megvalósítása Scrum keretrendszerben zajlik, ugyanis ez a legrugalm
 A fejleszteni kívánt termék felhasználói felülete a Vue3 webes JavaScript keretrendszerben kerül megvalósításra. A termék szerver-oldali logikát is igényel, amit a NestJS Node.js keretrendszerrel fogunk elkészíteni. Felhasználói adatok tárolására a MongoDB adatbázisszoftvert fogjuk használni. Minden JavaScript kódot TypeScripttel fogunk helyettesíteni a nyelv szigorúbb szabályai miatt. Kódszerkesztéshez a
 Visual Studio Code szoftvert fogjuk elsősorban használni. Öt fős csapatban dolgozunk, a feladatok Jira környezetben lesz kiosztva, mindez a
 csapattagok képességéhez és szabadidejéhez mérten elosztva.
+
+## Későbbi funkciók
+Ezeknek a funkcióknak kicsi a prioritása, nem kell egyelőre foglalkozni velük.
+- E-Mail megerősítés
+- Moderáció appon belül
+  - Moderátori panel
+
+## Egyéb jövőbeli tervek
+### Monetizáció
+Az oldalt eleinte saját pénzből, később esetleg adományok segítségével tervezzük fenntartani. A jövőben szeretnénk valahogy előfizetéseket vagy mikrotranzakciókat beiktatni, amikkel könnyen lehet pontokhoz hozzájutni. 
