@@ -15,9 +15,11 @@ Ahhoz, hogy az általunk feltölteni kívánt tartalom publikálásra kerüljön
 ## Megvalósítás
 
 A projekt megvalósítása Scrum keretrendszerben zajlik, ugyanis ez a legrugalmasabb és legkedvezőbb számunkra és az oldal számára, ennek az oka, hogy az iskolai gyakorlati munkáinkat ebben végezzük el, ebben vagyunk a leggyakorlottabbak, a felhasználók igényei pedig így a legkönnyebben kielégíthetőek. Igénybe vesszük a fejlesztéshez:
+
 Github - verziókezelő webes alkalmazást, 
 Jira - hibakövető
 Figma - webes felület(GUI, Layout) tervező. 
+
 A fejleszteni kívánt termék felhasználói felülete a Vue3 webes JavaScript keretrendszerben kerül megvalósításra. A termék szerver-oldali logikát is igényel, amit a NestJS Node.js keretrendszerrel fogunk elkészíteni. Felhasználói adatok tárolására a MongoDB adatbázisszoftvert fogjuk használni. Minden JavaScript kódot TypeScripttel fogunk helyettesíteni a nyelv szigorúbb szabályai miatt. Kódszerkesztéshez a
 Visual Studio Code szoftvert fogjuk elsősorban használni. Öt fős csapatban dolgozunk, a feladatok Jira környezetben lesz kiosztva, mindez a
 csapattagok képességéhez és szabadidejéhez mérten elosztva.
