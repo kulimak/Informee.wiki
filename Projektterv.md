@@ -12,7 +12,9 @@ Az Informee célja, hogy egy olyan platformot hozzunk létre a felhasználókkal
 Bárki, aki a weboldalra lép.
 
 ### Felhasználó
-Az, aki be van regisztrálva az Informee-re. A felhasználóról tárolva vannak az alábbi adatok:
+Az, aki be van regisztrálva az Informee-re.  
+A felhasználóról tárolva vannak az alábbi adatok:
+- Egyedi azonosító
 - Felhasználónév (egyedi)
 - E-Mail cím
 - Megjelenítőnév (az oldalon a felhasználónév helyett megjelenítendő szöveg)
@@ -25,9 +27,11 @@ Az, aki be van regisztrálva az Informee-re. A felhasználóról tárolva vannak
 Felhasználók által gyűjthető virtuális oldal-exkluzív fizetőeszköz. Az alap kezdőérték 500. Csak pozitív egész szám lehet. Pontokat posztokra lehet költeni. Hozzájutni úgy lehet, ha csinálsz egy posztot és pozitív értékeléseket kap az a poszt.
 
 ### Poszt
-Felhasználók által készített dokumentum, ami a szerző személyes készítménye. Kizárólag oktatással kapcsolatos témája lehet, érdekes, fontos információval legyen ellátva.
+Felhasználók által készített dokumentum, ami a szerző személyes készítménye. Kizárólag oktatással kapcsolatos témája lehet, érdekes, fontos információval legyen ellátva.  
 A posztról tárolva vannak az alábbi adatok:
-- Azonosító (egyedi)
+- Egyedi azonosító
+- Készítő azonosítója
+- URL azonosító
 - Cím
 - Tartalom (Markdown formátumban)
 - Létrehozás ideje
@@ -35,9 +39,11 @@ A posztról tárolva vannak az alábbi adatok:
 - Képek (base64 encoded)
 
 ### Értékelés
-Szöveges vélemény, ami egy posztról készült. Lehet pozitív vagy negatív.
-Az értékelésről tárolvavannak az alábbi adatok:
-- Azonosító (egyedi) (uuid)
+Szöveges vélemény, ami egy posztról készült. Lehet pozitív vagy negatív. A poszt készítője nem értékelheti a saját posztját.  
+Az értékelésről tárolva vannak az alábbi adatok:
+- Egyedi azonosító
+- Poszt azonosítója
+- Értékelést adó felhasználó azonosítója
 - Tartalom
 - Pozitivitás (true (pozitív értékelés) vagy false (negatív értékelés))
 
