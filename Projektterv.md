@@ -106,7 +106,6 @@ csapattagok képességéhez és szabadidejéhez mérten elosztva.
 
 ## Későbbi funkciók
 Ezeknek a funkcióknak kicsi a prioritása, nem kell egyelőre foglalkozni velük.
-- E-Mail megerősítés
 - Moderáció appon belül
   - Moderátori panel
 
