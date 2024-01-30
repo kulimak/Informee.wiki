@@ -69,7 +69,7 @@ Az értékelésről tárolva vannak az alábbi adatok:
 Az oldalra látogatva elsőnek a Kezdőlap fogad minket, itt rövid ismertetést nyújtunk a felhasználónak az oldal élményéből és működéséből. A Home pagen dönthet arról a felhasználó, hogy szeretne-e bejelentkezni, vagy regisztrálni (ahhoz, hogy használhassuk az Informee-t be kell jelentkeznünk). 
 
 ### Regisztráció
-A regisztrációkor kötelező adatként megadjuk az felhasználónevünket, majd a képernyőn megjelentetni kívánt nevünket, jelszót ami 8-12 karakter lehet, minimum egy nagybetű és szám, majd egy jelszó megerősítő mezőt töltünk ki. Végül kiválaszthatjuk, hogy milyen szintű ismeretek foglalkoztatnak minket, ez oktatási képzések körében értendő.  
+A regisztrációkor kötelező adatként megadjuk az e-mail címünket, a felhasználónevünket, majd a képernyőn megjelentetni kívánt nevünket, jelszót ami 8-12 karakter lehet, minimum egy nagybetű és szám, majd egy jelszó megerősítő mezőt töltünk ki. Végül kiválaszthatjuk, hogy milyen szintű ismeretek foglalkoztatnak minket, ez oktatási képzések körében értendő.  
 
 ### Bejelentkezés
 A bejelentkezéskor a felhasználói nevünkkel vagy e-mail címünkkel és a hozzátársított jelszavunkkal tudunk belépni.  
