@@ -22,6 +22,7 @@ A felhasználóról tárolva vannak az alábbi adatok:
 - Hashelt jelszó
 - Létrehozás ideje
 - Oktatási szint (általános iskola, középiskola, ...)
+- Kitiltás státusza
 
 ### Pont
 Felhasználók által gyűjthető virtuális oldal-exkluzív fizetőeszköz. Az alap kezdőérték 500. Csak pozitív egész szám lehet. Pontokat posztokra lehet költeni. Hozzájutni úgy lehet, ha csinálsz egy posztot és pozitív értékeléseket kap az a poszt.
