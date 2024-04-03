@@ -35,7 +35,6 @@ A posztról tárolva vannak az alábbi adatok:
 - Cím
 - Tartalom (Markdown formátumban)
 - Létrehozás ideje
-- Értékelés ID-je
 - Képek (base64 encoded)
 
 ### Értékelés
@@ -45,7 +44,7 @@ Az értékelésről tárolva vannak az alábbi adatok:
 - Poszt azonosítója
 - Értékelést adó felhasználó azonosítója
 - Tartalom
-- Pozitivitás (true (pozitív értékelés) vagy false (negatív értékelés))
+- Érték (1 (pozitív értékelés), 0 (Semleges értékelés) vagy -1 (negatív értékelés))
 
 ## Képességek
 
