@@ -84,7 +84,7 @@ A posztot megveheti a felhasználó a pontszámításból kapott pontok eredmén
 Ahhoz, hogy az általunk feltölteni kívánt tartalom publikálásra kerüljön, a "Feltöltés" oldalra kell mennünk. A "Feltöltés" oldalon markdown formátumú tartalommal, címmel és rövid leírással kell ellátnunk a feltölteni kívánt posztot. A tartalomszűrést tagekkel javíthatjuk, azaz a posztunkat eltudjuk és el is kell látnunk tagekkel, ezen felül letudjuk szűkíteni a keresést. Felmerülhet a jövőben, hogy az általunk feltöltött tartalom már nem releváns, vagy bármi egyéb hibát jelentettek a posztunkban, ebben az esetben, szintén a "Feltöltés" oldalon tudunk a helyzetnek megfelelően eljárni, amit úgy tudunk elérni ebben az esetben, hogyha megnyomjuk a saját posztok oldalon a hibás poszton a szerkesztés gombot(a szerkesztés minden esetben elérhető a poszt feltöltőjének).  
 
 ### Profil
-A hiteles posztokhoz aligha elengedhetetlen a hiteles fiók, így tehát lehetőségünk lesz a "Profil" oldalon arra, hogy szerkesszük e-mail címünket, felhasználónevet, a képernyőn megjelenő nevet és megváltoztathatjuk, hogy milyen oktatási képzések érdekelnek minket. 
+A hiteles posztokhoz aligha elengedhetetlen a hiteles fiók, így tehát lehetőségünk lesz a "Profil" oldalon arra, hogy szerkesszük e-mail címünket, felhasználónevet, a képernyőn megjelenő nevet és megváltoztathatjuk, hogy milyen oktatási képzések érdekelnek minket. Továbbá egy profilképet és egy banner képet is beállíthatunk.
 
 ### Saját posztok
 A "saját posztok" oldalon elérhetjük és könnyebben nyomon követhetjük a posztjainkat és azok állapotát. 
