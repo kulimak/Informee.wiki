@@ -24,7 +24,7 @@ A felhasználóról tárolva vannak az alábbi adatok:
 - Oktatási szint (általános iskola, középiskola, ...)
 - Kitiltás státusza
 
-### Pont
+### Kredit
 Felhasználók által gyűjthető virtuális oldal-exkluzív fizetőeszköz. Az alap kezdőérték 500. Csak pozitív egész szám lehet. Pontokat posztokra lehet költeni. Hozzájutni úgy lehet, ha csinálsz egy posztot és pozitív értékeléseket kap az a poszt.
 
 ### Poszt
@@ -47,7 +47,7 @@ Az értékelésről tárolva vannak az alábbi adatok:
 - Tartalom
 - Érték (1 (pozitív értékelés), 0 (Semleges értékelés) vagy -1 (negatív értékelés))
 
-## Képességek
+## Jogosultságok
 
 - Látogató (nem regisztrált felhasználó):
   - Kezdőlap és Rólunk megtekintése
@@ -81,12 +81,15 @@ Tehát bejelentkezés vagy regisztráció után, az appba navigálunk át, ponto
 A posztot megveheti a felhasználó a pontszámításból kapott pontok eredményéért. A posztot megvétel után bármikor megtekintheti ingyen a felhasználó. A posztot (a poszt készítőjén kívül) mindenki tudja értékelni. Az értékelésért a felhasználó kap pontot  
 
 ### Feltöltés
-Ahhoz, hogy az általunk feltölteni kívánt tartalom publikálásra kerüljön, a "Feltöltés" oldalra kell mennünk. A "Feltöltés" oldalon markdown formátumú tartalommal, címmel és rövid leírással kell ellátnunk a feltölteni kívánt posztot. A tartalomszűrést tagekkel javíthatjuk, azaz a posztunkat eltudjuk és el is kell látnunk tagekkel, ezen felül letudjuk szűkíteni a keresést. Felmerülhet a jövőben, hogy az általunk feltöltött tartalom már nem releváns, vagy bármi egyéb hibát jelentettek a posztunkban, ebben az esetben, szintén a "Feltöltés" oldalon tudunk a helyzetnek megfelelően eljárni.  
+Ahhoz, hogy az általunk feltölteni kívánt tartalom publikálásra kerüljön, a "Feltöltés" oldalra kell mennünk. A "Feltöltés" oldalon markdown formátumú tartalommal, címmel és rövid leírással kell ellátnunk a feltölteni kívánt posztot. A tartalomszűrést tagekkel javíthatjuk, azaz a posztunkat eltudjuk és el is kell látnunk tagekkel, ezen felül letudjuk szűkíteni a keresést. Felmerülhet a jövőben, hogy az általunk feltöltött tartalom már nem releváns, vagy bármi egyéb hibát jelentettek a posztunkban, ebben az esetben, szintén a "Feltöltés" oldalon tudunk a helyzetnek megfelelően eljárni, amit úgy tudunk elérni ebben az esetben, hogyha megnyomjuk a saját posztok oldalon a hibás poszton a szerkesztés gombot(a szerkesztés minden esetben elérhető a poszt feltöltőjének).  
 
 ### Profil
 A hiteles posztokhoz aligha elengedhetetlen a hiteles fiók, így tehát lehetőségünk lesz a "Profil" oldalon arra, hogy szerkesszük e-mail címünket, felhasználónevet, a képernyőn megjelenő nevet és megváltoztathatjuk, hogy milyen oktatási képzések érdekelnek minket. 
 
-### Mások profilja
+### Saját posztok
+A "saját posztok" oldalon elérhetjük és könnyebben nyomon követhetjük a posztjainkat és azok állapotát. 
+
+### Mások profilja(és posztjai)
 Mások profilját is ugyanúgy meg tudjuk tekinteni. 
 
 ### Rólunk
@@ -108,6 +111,7 @@ csapattagok képességéhez és szabadidejéhez mérten elosztva.
 Ezeknek a funkcióknak kicsi a prioritása, nem kell egyelőre foglalkozni velük.
 - Moderáció appon belül
   - Moderátori panel
+- A hibás vagy nem releváns posztról e-mailben kívánunk értesítést küldeni
 
 ## Egyéb jövőbeli tervek
 ### Monetizáció
